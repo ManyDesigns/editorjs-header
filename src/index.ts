@@ -258,10 +258,23 @@ export default class Header {
    * Sanitizer Rules
    */
   static get sanitize() {
-    return {
-      level: false,
-      text: {},
-    };
+      const span = {
+          class: true,
+          title: true,
+          style: true,
+          'data-link': true,
+          'data-location': true,
+          'data-vox1': true,
+          'data-vox2': true,
+      };
+      return {
+          level: true,
+          text: {
+              br: true,
+              span,
+          },
+          span,
+      };
   }
 
   /**
