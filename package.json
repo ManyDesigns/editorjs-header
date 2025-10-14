@@ -19,9 +19,9 @@
   "types": "./dist/index.d.ts",
   "exports": {
     ".": {
+      "types": "./dist/index.d.ts",
       "import": "./dist/header.mjs",
-      "require": "./dist/header.umd.js",
-      "types": "./dist/index.d.ts"
+      "require": "./dist/header.umd.js"
     }
   },
   "scripts": {
@@ -34,9 +34,9 @@
   },
   "devDependencies": {
     "typescript": "^5.4.5",
-    "vite": "^4.5.0",
+    "vite": "^7.1.9",
     "vite-plugin-css-injected-by-js": "^3.3.0",
-    "vite-plugin-dts": "^3.9.1"
+    "vite-plugin-dts": "^4.5.4"
   },
   "dependencies": {
     "@codexteam/icons": "^0.0.5",
